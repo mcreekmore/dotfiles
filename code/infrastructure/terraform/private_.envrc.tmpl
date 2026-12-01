@@ -7,3 +7,6 @@ export TF_VAR_cloudflare_zone_id={{ (bitwardenFields "item" "cloudflare.com").cr
 export CLOUDFLARE_API_TOKEN={{ (bitwardenFields "item" "cloudflare.com").terraform_zone_token.value }}
 export CLOUDFLARE_ZONE_ID={{ (bitwardenFields "item" "cloudflare.com").creekmore_io_zone_id.value }}
 export CLOUDFLARE_ACCOUNT_ID={{ (bitwardenFields "item" "cloudflare.com").account_id.value }}
+
+export PROXMOX_VE_API_TOKEN={{ (bitwardenFields "item" "proxmox").PROXMOX_VE_API_TOKEN.value | squote }}
+export PVE_SMTP_PASSWORD={{ (bitwardenFields "item" "proxmox").PVE_SMTP_PASSWORD.value | squote }}
