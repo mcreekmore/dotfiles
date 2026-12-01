@@ -145,12 +145,19 @@ packages:
     - JesseDuffield.lazygit
     - mtkennerly.ludusavi
     - Klocman.BulkCrapUninstaller
+    - GitHub.cli
   scoop:
     buckets:
       - extras
       - nerd-fonts
     packages:
       - nerd-fonts/Hack-NF-Mono
+  pi:
+    - npm:pi-local-models
+    - npm:pi-mcp-adapter
+    - npm:pi-web-access
+    - npm:pi-subagents
+    - npm:@dietrichgebert/ponytail
   claude:
     marketplaces:
       - anthropics/claude-plugins-official
